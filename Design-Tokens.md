@@ -1,3 +1,3 @@
-# Milky-Way
+# Design Tokens
 
 The official Contactlab Design System.
