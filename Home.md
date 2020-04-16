@@ -8,7 +8,7 @@ The official Contactlab Design System.
 
 ---
 
-## [Marketing Cloud logo](./packages/marketing-cloud-logo)
+## [Marketing Cloud logo](https://github.com/contactlab/milky-way/tree/master/packages/marketing-cloud-logo)
 
 The Web Components and resources related to the Contactlab Marketing Cloud logo. The package also include the [Explore][mc-explore] & [Developer][mc-developer] websites logo.
 
@@ -17,7 +17,7 @@ The Web Components and resources related to the Contactlab Marketing Cloud logo.
 
 ---
 
-## [Design tokens](./packages/design-tokens)
+## [Design tokens](https://github.com/contactlab/milky-way/tree/master/packages/design-tokens)
 
 [![Design Tokens Package][design-tokens-badge]][design-tokens]
 
@@ -25,13 +25,13 @@ Named entities that store visual-design info, in order to maintain a scalable, c
 
 ---
 
-## [Emails](./packages/emails)
+## [Emails](https://github.com/contactlab/milky-way/tree/master/packages/emails)
 
 The Contactlab Marketing Cloud transactional emails.
 
 ---
 
-## [Service pages](./packages/service-pages)
+## [Service pages](https://github.com/contactlab/milky-way/tree/master/packages/service-pages)
 
 The Contactlab Marketing Cloud service pages.
 
