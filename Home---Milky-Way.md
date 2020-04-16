@@ -1,5 +1,3 @@
-# Milky-Way
-
 The official Contactlab Design System.
 
 [![Dependabot][dependabot-badge]][dependabot]
