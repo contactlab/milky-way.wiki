@@ -47,7 +47,6 @@ The Contactlab Marketing Cloud service pages.
 <!---
   L I N K S
 -->
-[contactlab]: https://contactlab.com
 [dependabot]: https://dependabot.com
 [design-tokens]: https://www.npmjs.com/package/@contactlab/ds-tokens
 [mc-developer]: http://developer.contactlab.com
