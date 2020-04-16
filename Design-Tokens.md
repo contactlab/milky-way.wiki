@@ -1,3 +1,1 @@
-# Design Tokens
-
-The official Contactlab Design System.
+The official Contactlab Design Tokens.
